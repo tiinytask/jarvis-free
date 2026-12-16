@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#06142d">
+<meta name="description" content="JARVIS personal assistant">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<title>JARVIS</title>
+</head>
+<body>
+<div class="shell">
+  <header><div class="orb"></div><div><h1>J.A.R.V.I.S.</h1><p>PERSONAL ASSISTANT · LOCAL MODE</p></div><span id="status">READY</span></header>
+  <main>
+    <section class="panel hero"><div class="ring"><div class="core">J</div></div><h2>Good day.</h2><p id="clock"></p><p class="muted">I'm ready when you are.</p></section>
+    <section class="panel">
+      <h3>Conversation</h3><div id="chat" aria-live="polite"><p class="bot">JARVIS: Hello. You can ask for the date, time, your reminders, or a daily briefing.</p></div>
+      <div class="controls"><input id="message" placeholder="Type a command..." autocomplete="off"><button id="send">SEND</button><button id="mic" class="secondary">MIC</button></div>
+      <p class="hint">Try: “remind me tomorrow at 4 pm to study”, “what's today?”, or “daily briefing”.</p>
+    </section>
+    <section class="panel">
+      <div class="sectionhead"><h3>Reminders</h3><button id="brief" class="secondary">BRIEFING</button></div>
+      <div id="reminders"><p class="muted">No reminders saved yet.</p></div>
+    </section>
+    <section class="panel privacy"><h3>Privacy controls</h3><p>JARVIS does not listen in the background. Microphone access starts only when you tap MIC. You can remove saved reminders from this device using CLEAR ALL.</p><button id="clear" class="danger">CLEAR ALL REMINDERS</button></section>
+  </main>
+  <footer>JARVIS FREE · Data stays in this browser</footer>
+</div>
+<script src="app.js"></script>
+</body></html>
